@@ -1,5 +1,5 @@
-import {Song, Converter} from './ireal.mjs';
-import {zipSync, strToU8} from './fflate.mjs';
+import {Song, Converter} from './ireal.js';
+import {zipSync, strToU8} from './fflate.js';
 
 const form=document.querySelector('form'), status=document.querySelector('output');
 const list=document.querySelector('#list'), file=document.querySelector('#file');
