@@ -1,1 +1,1 @@
-{"name":"ireal-musicxml-converter","version":"1.0.2","private":true,"type":"module","license":"GPL-3.0-only","scripts":{"build":"python build.py"},"dependencies":{"@music-i18n/ireal-musicxml":"2.1.1","fflate":"0.8.2"}}
+{"name":"ireal-musicxml-converter","version":"1.0.3","private":true,"type":"module","license":"GPL-3.0-only","scripts":{"build":"python build.py"},"dependencies":{"@music-i18n/ireal-musicxml":"2.1.1","fflate":"0.8.2"}}
